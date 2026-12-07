@@ -1,5 +1,8 @@
 server:
   port: 8085
+  servlet:
+    encoding:
+      force: true   # sonst liefert Mustache die Seite als ISO-8859-1 aus
 
 spring:
   application:

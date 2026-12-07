@@ -15,7 +15,7 @@ html {
             div(class: 'stats') {
                 p {
                     yield 'Gesamt: '
-                    strong(persons.size())
+                    strong(model.persons.size())   // model.: die Template-Klasse heißt selbst "persons"
                     yield ' Personen'
                 }
             }
@@ -33,7 +33,7 @@ html {
                     }
                 }
                 tbody {
-                    persons.each { person ->
+                    model.persons.each { person ->
                         tr {
                             td(person.id)
                             td(person.fullName)

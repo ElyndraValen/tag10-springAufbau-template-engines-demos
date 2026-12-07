@@ -6,3 +6,5 @@ spring:
     name: freemarker-demo
   freemarker:
     cache: false
+    suffix: .ftl   # Boot-3-Default wäre .ftlh
+

@@ -22,3 +22,6 @@ target/
 .mvn/
 mvnw
 mvnw.cmd
+
+### JTE ###
+jte-classes/

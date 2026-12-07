@@ -61,6 +61,8 @@ mvn spring-boot:run
 
 Dann öffne: `http://localhost:8080`
 
+> ℹ️ Starte die Demos mit `mvn spring-boot:run` **im jeweiligen Modul-Ordner**. `jsp-demo` (JSPs unter `src/main/webapp`) und `jte-demo` (Development Mode liest `src/main/resources/templates`) sind darauf angewiesen – als `java -jar` laufen diese beiden so nicht.
+
 ### Alle Projekte testen
 
 Du kannst alle 7 Projekte parallel starten (verschiedene Ports) und vergleichen:
