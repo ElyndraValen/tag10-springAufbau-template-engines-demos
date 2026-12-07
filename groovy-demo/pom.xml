@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>groovy-demo</artifactId>
     <version>1.0.0</version>
-    <n>Groovy Templates Demo</n>
+    <name>Groovy Templates Demo</name>
     <description>Spring Boot Demo mit Groovy Templates Template Engine</description>
     
     <properties>

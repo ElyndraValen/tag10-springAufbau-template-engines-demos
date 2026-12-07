@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>mustache-demo</artifactId>
     <version>1.0.0</version>
-    <n>Mustache Demo</n>
+    <name>Mustache Demo</name>
     <description>Spring Boot Demo mit Mustache Template Engine</description>
     
     <properties>

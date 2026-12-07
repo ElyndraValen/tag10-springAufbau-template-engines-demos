@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>pebble-demo</artifactId>
     <version>1.0.0</version>
-    <n>Pebble Demo</n>
+    <name>Pebble Demo</name>
     <description>Spring Boot Demo mit Pebble Template Engine</description>
     
     <properties>

@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>jte-demo</artifactId>
     <version>1.0.0</version>
-    <n>JTE Demo</n>
+    <name>JTE Demo</name>
     <description>Spring Boot Demo mit JTE Template Engine</description>
     
     <properties>

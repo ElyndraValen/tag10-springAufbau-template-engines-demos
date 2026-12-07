@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>jsp-demo</artifactId>
     <version>1.0.0</version>
-    <n>JSP Demo</n>
+    <name>JSP Demo</name>
     <description>Spring Boot Demo mit JSP Template Engine</description>
     
     <properties>
